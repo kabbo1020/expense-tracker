@@ -1,0 +1,7 @@
+# Try these one by one (uses a throwaway demo file):
+python3 expense_tracker.py --db demo.json add 250 food "lunch" --date 2026-12-01
+python3 expense_tracker.py --db demo.json add 60 transport "bus fare" --date 2026-12-01
+python3 expense_tracker.py --db demo.json add 900 groceries "weekly bazaar" --date 2026-12-02
+python3 expense_tracker.py --db demo.json budget 5000 --month 2026-12
+python3 expense_tracker.py --db demo.json summary --month 2026-12
+python3 expense_tracker.py --db demo.json export --month 2026-12
